@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premier Inn Inspired Hotel Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #ffffff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    header {
+      background: #4b145f;
+      color: white;
+      padding: 18px 0;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      color: #ffd54f;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #4b145f, #7b2cbf);
+      color: white;
+      padding: 70px 0;
+    }
+
+    .hero-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      max-width: 550px;
+      margin-bottom: 25px;
+      color: #f1e9f7;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: #ffd54f;
+      color: #222;
+    }
+
+    .btn-primary:hover {
+      background: #ffca28;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.12);
+    }
+
+    .booking-box {
+      flex: 1;
+      min-width: 320px;
+      max-width: 420px;
+      background: white;
+      color: #222;
+      padding: 28px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .booking-box h2 {
+      margin-bottom: 20px;
+      color: #4b145f;
+    }
+
+    .booking-box input,
+    .booking-box select,
+    .booking-box button {
+      width: 100%;
+      padding: 13px 14px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .booking-box button {
+      background: #4b145f;
+      color: white;
+      border: none;
+      font-weight: bold;
+    }
+
+    .booking-box button:hover {
+      background: #391048;
+    }
+
+    .features {
+      padding: 60px 0;
+      background: #fff;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .feature-card {
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 12px;
+      color: #4b145f;
+    }
+
+    .destinations {
+      background: #f8f8fb;
+      padding: 60px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+      font-size: 34px;
+      color: #4b145f;
+      margin-bottom: 8px;
+    }
+
+    .destination-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .destination-card {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .destination-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .destination-image {
+      height: 180px;
+      background: linear-gradient(135deg, #8e44ad, #f1c40f);
+    }
+
+    .destination-content {
+      padding: 20px;
+    }
+
+    .destination-content h3 {
+      margin-bottom: 10px;
+      color: #4b145f;
+    }
+
+    .price {
+      display: inline-block;
+      margin-top: 12px;
+      font-weight: bold;
+      color: #7b2cbf;
+    }
+
+    .cta {
+      padding: 70px 0;
+      background: #4b145f;
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: 0 auto 25px;
+      color: #eee;
+    }
+
+    footer {
+      background: #2d0d38;
+      color: #ddd;
+      text-align: center;
+      padding: 22px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-text h1 {
+        font-size: 34px;
+      }
+
+      .nav-links {
+        margin-top: 12px;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .hero {
+        padding: 50px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <div class="logo">Premier Inn</div>
+      <nav class="nav-links">
+      <a href="index.html">Home</a>  
+      <a href="hotels.html">Hotels</a>
+      <a href="business.html">Business</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="deals.html">Deals</a>
+      <a href="help.html">Help</a>
+</nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Find your perfect hotel stay with comfort and style</h1>
+        <p>Explore modern rooms, airport hotels, family stays, and best-value offers in a beautifully designed hotel booking webpage.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary">Book Now</button>
+          <button class="btn btn-secondary">Explore Hotels</button>
+        </div>
+      </div>
+
+      <div class="booking-box">
+        <h2>Search Your Stay</h2>
+        <input type="text" placeholder="Enter destination or hotel" />
+        <input type="date" />
+        <input type="date" />
+        <select>
+          <option>2 Adults</option>
+          <option>1 Adult</option>
+          <option>3 Adults</option>
+        </select>
+        <select>
+          <option>1 Room</option>
+          <option>2 Rooms</option>
+          <option>3 Rooms</option>
+        </select>
+        <button>Check Availability</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container feature-grid">
+      <div class="feature-card">
+        <h3>Airport Hotels</h3>
+        <p>Stay close to major airports with comfortable rooms and convenient access to terminals.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Family Friendly</h3>
+        <p>Enjoy spacious rooms, cozy beds, and amenities suitable for every type of family trip.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Best Value Deals</h3>
+        <p>Browse affordable offers and discover premium stays with elegant design and easy booking.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="destinations">
+    <div class="container">
+      <div class="section-title">
+        <h2>Popular Destinations</h2>
+        <p>Choose from our most loved hotel locations</p>
+      </div>
+
+      <div class="destination-grid">
+        <div class="destination-card">
+          <div class="destination-image"><img src="https://www.premierinn.com/content/dam/pi/websites/desktop/homepage/brand-promos/germany-transformed.webp.pagespeed.ce.xqWvNY8lV7.webp" alt="London Heathrow" height="180px"></div>
+          <div class="destination-content">
+            <h3>London Heathrow</h3>
+            <p>Comfortable stay near the airport with modern rooms and quick check-in options.</p>
+            <span class="price">From £69</span>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="destination-image"><img src="https://www.premierinn.com/content/dam/pi/websites/desktop/short-breaks/hiking-in-the-uk/photos/xhelvellyn-hiking-guide-500x320.jpg.pagespeed.ic.lyaoM1tK3w.webp" alt="Gatwick Airport" height="180px"></div>
+          <div class="destination-content">
+            <h3>Gatwick Airport</h3>
+            <p>Relax before your journey with clean rooms, dining options, and smooth booking.</p>
+            <span class="price">From £72</span>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="destination-image"><img src="https://www.premierinn.com/content/dam/pi/websites/desktop/guides/harrogate/xharrogate-cycling-stock-01-500x320.jpg.pagespeed.ic.Vx2UK1NWso.webp" alt="Manchester Airport" height="180px"></div>
+          <div class="destination-content">
+            <h3>Manchester Airport</h3>
+            <p>Perfect for business and leisure travelers looking for convenience and comfort.</p>
+            <span class="price">From £65</span>
+          </div>
+        </div>
+
+        <div class="destination-card">
+          <div class="destination-image"><img src="https://www.premierinn.com/content/dam/pi/websites/desktop/international/middle-east/xhomepage-middle-east-hotels-630x404.jpg.pagespeed.ic.26oVT7uOxv.webp" alt="Birmingham Airport" height="180px"></div>
+          <div class="destination-content">
+            <h3>Birmingham Airport</h3>
+            <p>Stay in stylish rooms with everything you need for a relaxed overnight experience.</p>
+            <span class="price">From £68</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Book your next stay today</h2>
+      <p>Enjoy a premium hotel website design with attractive sections, booking form, destination cards, and responsive layout.</p>
+      <button class="btn btn-primary">Get Started</button>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Premier Inn inspired webpage. Designed with HTML and CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>

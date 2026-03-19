@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Business</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .business-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .business-card {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+      transition: 0.3s;
+    }
+
+    .business-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .business-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .business-content {
+      padding: 15px;
+    }
+
+    .business-content h3 {
+      color: #4b145f;
+      margin-bottom: 8px;
+    }
+
+    .features-list {
+      margin-top: 30px;
+      line-height: 1.8;
+    }
+
+    .features-list li {
+      margin-bottom: 8px;
+    }
+
+    .cta-box {
+      margin-top: 40px;
+      padding: 25px;
+      background: #4b145f;
+      color: white;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .cta-box button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #ffd54f;
+      color: #222;
+      font-weight: bold;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .cta-box button:hover {
+      background: #ffca28;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <div class="logo">Premier Inn</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="hotels.html">Hotels</a>
+      <a href="business.html" class="active">Business</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="deals.html">Deals</a>
+      <a href="help.html">Help</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page container">
+  <h1>Business Stays & Services</h1>
+  <p>Designed for professionals, our business services offer comfort, convenience, and productivity during your travels.</p>
+
+  <!-- Business Services -->
+  <div class="business-grid">
+
+    <div class="business-card">
+      <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf" alt="Corporate Booking">
+      <div class="business-content">
+        <h3>Corporate Booking</h3>
+        <p>Special corporate plans with flexible booking options and discounted rates.</p>
+      </div>
+    </div>
+
+    <div class="business-card">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c" alt="Meeting Rooms">
+      <div class="business-content">
+        <h3>Meeting Rooms</h3>
+        <p>Fully equipped meeting rooms with projectors, Wi-Fi, and conference facilities.</p>
+      </div>
+    </div>
+
+    <div class="business-card">
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df" alt="Workspaces">
+      <div class="business-content">
+        <h3>Workspaces</h3>
+        <p>Quiet and comfortable workspaces for remote working and business tasks.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Features List -->
+  <h2 style="margin-top:40px; color:#4b145f;">Why Choose Us for Business?</h2>
+  <ul class="features-list">
+    <li>✔ High-speed Wi-Fi in all rooms</li>
+    <li>✔ 24/7 business support services</li>
+    <li>✔ Easy check-in & check-out</li>
+    <li>✔ Prime locations near business hubs</li>
+    <li>✔ Comfortable work-friendly rooms</li>
+  </ul>
+
+  <!-- CTA -->
+  <div class="cta-box">
+    <h2>Plan Your Business Stay Today</h2>
+    <p>Book your next business trip with ease and enjoy premium comfort.</p>
+    <button>Book Now</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Hotel Website</p>
+</footer>
+
+</body>
+</html>
